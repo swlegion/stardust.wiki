@@ -18,7 +18,7 @@ Take a moment to become familiar with our [issue labels](https://github.com/swle
 | ![#ffc274](https://via.placeholder.com/15/ffc274/000000?text=+) | `tokens`| Related to tokens |
 | ![#ffc274](https://via.placeholder.com/15/ffc274/000000?text=+) | `user interface` | Related to the user interface |
 |                                                                 | **Feedback**   | |
-| ![#cc317c](https://via.placeholder.com/15/cc317c/000000?text=+) | `discussion`   | Discussing something |
+| ![#cc317c](https://via.placeholder.com/15/cc317c/000000?text=+) | `feedback`   | Discussing something |
 |                                                                 | **Improvements**   | |
 | ![#91ca55](https://via.placeholder.com/15/91ca55/000000?text=+) | `feature`   | New feature to the mod |
 | ![#5ebeff](https://via.placeholder.com/15/5ebeff/000000?text=+) | `enhancement`   | Enhance an existing feature |
