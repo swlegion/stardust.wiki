@@ -5,6 +5,7 @@ Take a moment to become familiar with our [issue labels](https://github.com/swle
 |                                                                 | Name      | Description |
 |-----------------------------------------------------------------|-----------|-------------|
 |                                                                 | **Misc**   | |
+| ![#fcccff](https://via.placeholder.com/15/fcccff/000000?text=+) | `gameplay` | Specific to how the game feels |
 | ![#d3565d](https://via.placeholder.com/15/d3565d/000000?text=+) | `needs attention` | Needs priority attention |
 | ![#f9d0c4](https://via.placeholder.com/15/f9d0c4/000000?text=+) | `trivial` | Will take just a few minutes |
 |                                                                 | **Platform**   | |
