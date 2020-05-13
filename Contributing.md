@@ -6,6 +6,7 @@ Take a moment to become familiar with our [issue labels](https://github.com/swle
 |-----------------------------------------------------------------|-----------|-------------|
 |                                                                 | **Misc**   | |
 | ![#d3565d](https://via.placeholder.com/15/d3565d/000000?text=+) | `needs attention` | Needs priority attention |
+| ![#f9d0c4](https://via.placeholder.com/15/f9d0c4/000000?text=+) | `trivial` | Will take just a few minutes |
 |                                                                 | **Platform**   | |
 | ![#bfd4f2](https://via.placeholder.com/15/bfd4f2/000000?text=+) | `windows` | Issues that effect Windows users |
 | ![#bfd4f2](https://via.placeholder.com/15/bfd4f2/000000?text=+) | `macos`   | Issues that effect MacOS users |
