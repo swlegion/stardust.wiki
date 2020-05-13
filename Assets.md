@@ -4,7 +4,7 @@ Stardust uses a wide variety of [Tabletop Simulator compatible asset files][1] (
 
 # Development
 
-Some assets are relatively simple to produce/source, and we do not host the "raw" forms (e.g. Photoshop, Unity Project) for them. For more complicated or common assets, we have a [private repository](https://github.com/swlegion/assets). Please [ask one of the development leads](https://github.com/swlegion/stardust/wiki/Community) for access, and explain why.
+Some assets are relatively simple to produce/source, and we do not host the "raw" forms (e.g. Photoshop, Unity Project) for them. For more complicated or common assets, we have a [private repository](https://github.com/swlegion/assets). Please [ask one of the development leads](https://github.com/swlegion/stardust/wiki/Contact) for access, and explain why.
 
 # Hosting
 
