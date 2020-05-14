@@ -5,7 +5,7 @@ Table-top miniatures games provide lots of ownership (agency) granted to a playe
 * Deployment
 * Tactics
 
-One thing that potentially differentiates a game on [Tabletop Simulator][2] from IRL (in real life) is the ability to add more contextual information and varying degrees of automation to make harder tasks easier and to make easier tasks trivial. One example is the ability to automatically "pick up" all order tokens at the end of the round - it's pretty indisputable this isn't part of the game and automating that task is beneficial for everyone.
+One thing that potentially differentiates a game on [Tabletop Simulator][1] from IRL (in real life) is the ability to add more contextual information and varying degrees of automation to make harder tasks easier and to make easier tasks trivial. One example is the ability to automatically "pick up" all order tokens at the end of the round - it's pretty indisputable this isn't part of the game and automating that task is beneficial for everyone.
 
 That being said, there is going to be disagreement on exactly what constitutes a player agency decision - for example, should we warn or give a much more apparent indication of moving within the range of a _standby_-able unit or within the range of an objective? This wiki page hopes to better constitute that discussion.
 
@@ -62,5 +62,4 @@ Examples include (but are not limited to):
 
 One addendum is we could add a future _Practice_ mode, which enables, for non-competitive events or practice games, a series of enhanced assists for improving your game or learning the gamer better. When this mode is enabled (and it should be obvious to all players), we do not need to abide by the agency restrictions above.
 
-[1]: https://www.fantasyflightgames.com/en/products/star-wars-legion/
-[2]: https://store.steampowered.com/app/286160/Tabletop_Simulator/
+[1]: https://store.steampowered.com/app/286160/Tabletop_Simulator/
