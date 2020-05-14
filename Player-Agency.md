@@ -1,4 +1,4 @@
-[Star Wars Legion][1] is an involved table-top miniatures game with lots of ownership granted to a player:
+Table-top miniatures games provide lots of ownership (agency) granted to a player:
 
 * List-building
 * Selecting optimal table sides and battle cards
