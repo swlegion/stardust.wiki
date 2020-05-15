@@ -10,12 +10,18 @@
 
 Base Size           | Example Unit        | MM         | Inches (TTS)    | Collider `.obj`
 ------------------- | ------------------- | ---------- | --------------- | ---------------
-Small               | Rebel Trooper       | 27         | 1.06299         | 🚧 
-Medium              | 74-Z Speeder Bike   | 44         | 1.73228         | 🚧 
-Large               | AT-RT               | 64         | 2.51969         | 🚧 
-Huge                | T-47 Airspeeder     | 94         | 3.70079         | 🚧 
-Gigantic            | Saber-class Tank    | 144        | 5.66929         | 🚧 
+Small               | Rebel Trooper       | 27         | 1.06299         | [`colliders/small.obj`][s]
+Medium              | 74-Z Speeder Bike   | 44         | 1.73228         | [`colliders/medium.obj`][m]
+Large               | AT-RT               | 64         | 2.51969         | [`colliders/large.obj`][l]
+Huge                | T-47 Airspeeder     | 94         | 3.70079         | [`colliders/huge.obj`][h]
+Gigantic            | Saber-class Tank    | 144        | 5.66929         | [`colliders/gigantic.obj`][g]
 Oblong              | TX225 GAVw Tank     | 169        | 6.65354         | 🚧 
+
+[s]: https://github.com/swlegion/stardust/blob/master/assets/collider/small.obj
+[m]: https://github.com/swlegion/stardust/blob/master/assets/collider/medium.obj
+[l]: https://github.com/swlegion/stardust/blob/master/assets/collider/large.obj
+[h]: https://github.com/swlegion/stardust/blob/master/assets/collider/huge.obj
+[g]: https://github.com/swlegion/stardust/blob/master/assets/collider/gigantic.obj
 
 # Movement Templates
 
