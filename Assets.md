@@ -1,10 +1,16 @@
-Stardust uses a wide variety of [Tabletop Simulator compatible asset files][1] (`.obj`, `.unity3d`, image files, etc).
+Stardust uses a wide variety of [Tabletop Simulator compatible asset files][1] (`.obj`, `.unity3d`, image files).
 
 [1]: https://kb.tabletopsimulator.com/custom-content/asset-importing/
 
 # Development
 
 Some assets are relatively simple to produce/source, and we do not host the "raw" forms (e.g. Photoshop, Unity Project) for them. For more complicated or common assets, we have a [private repository](https://github.com/swlegion/assets). Please [ask one of the development leads](https://github.com/swlegion/stardust/wiki/Contact) for access, and explain why.
+
+It is highly recommended to run with `Mod Caching` disabled when developing:
+
+![](https://user-images.githubusercontent.com/168174/82128298-f6246b00-976e-11ea-9755-71a6ab9d2015.png)
+
+_Disable (un-check) `Mod Caching`_
 
 # Hosting
 
@@ -23,6 +29,16 @@ object.setCustomObject({
   mesh = 'https://localhost:12345/templates/move/speed-1.obj'
 })
 ```
+
+# Testing with others
+
+The asset workflow right now does not support non-Single-player games, as other users that connect would not be able to resolve the Asset URLs. You can build a version of the mod that uses _GitHub_ as the asset source location to be able to test with others:
+
+```bash
+$ npm run build -- --use-github-for-assets
+```
+
+> ❗ GitHub is not meant to be used for hosting files, so please only do this for testing! 
 
 # Publishing
 
