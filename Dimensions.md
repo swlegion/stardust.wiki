@@ -25,12 +25,40 @@ Oblong              | TX225 GAVw Tank     | 169        | 6.65354         | 🚧
 
 # Movement Templates
 
-> ❗**WARNING**: When using a notched base (currently any base but _Small_), there is a -6mm adjustment.
+> ❗**WARNING**: When using a notched base (any base but _Small_), there is a -6mm adjustment.
 >
 > In practice this means that a speed-2 move for a _Medium_ base, for example, is -0.23622in less.
 
-Template Size       | MM        | Inches (TTS)    | Ruler `.obj` | Projection `.unity3d`
-------------------- | --------- | --------------- | ------------ | ---------------------
-Speed 1             | 75        | 2.95276         | 🚧           | 🚧
-Speed 2             | 125       | 4.92126         | 🚧           | 🚧
-Speed 3             | 175       | 6.88976         | 🚧           | 🚧
+Template Size       | MM        | Inches (TTS)    | Ruler `.obj` |
+------------------- | --------- | --------------- | ------------ |
+Speed 1             | 75        | 2.95276         | [`tools/movement/rulers/speed.1.obj`][S1]
+Speed 2             | 125       | 4.92126         | [`tools/movement/rulers/speed.2.obj`][S2]
+Speed 3             | 175       | 6.88976         | [`tools/movement/rulers/speed.3.obj`][S3]
+
+[S1]: https://github.com/swlegion/stardust/blob/master/assets/tools/movement/rulers/speed.1.obj
+[S2]: https://github.com/swlegion/stardust/blob/master/assets/tools/movement/rulers/speed.2.obj
+[S3]: https://github.com/swlegion/stardust/blob/master/assets/tools/movement/rulers/speed.3.obj
+
+# Movement Ruler Rings
+
+> 🚧 _Currently only small (27mm) bases are supported_
+
+## Small (27mm)
+
+Template Size       | Ring  `.unity3d` |
+------------------- | ---------------- |
+Speed 1             | [`tools/movement/ranges/small.1.unity3d`][MS1]
+Speed 2             | [`tools/movement/ranges/small.2.unity3d`][MS2]
+Speed 3             | [`tools/movement/ranges/small.3.unity3d`][MS3]
+
+[MS1]: https://github.com/swlegion/stardust/blob/master/assets/tools/movement/ranges/small.1.unity3d
+[MS2]: https://github.com/swlegion/stardust/blob/master/assets/tools/movement/ranges/small.2.unity3d
+[MS3]: https://github.com/swlegion/stardust/blob/master/assets/tools/movement/ranges/small.3.unity3d
+
+# Range Ruler Rings
+
+Unit Base Size      | Ring  `.unity3d` |
+------------------- | ---------------- |
+Small               | [`tools/ranges/small.unity3d`][RS]
+
+[RS]: https://github.com/swlegion/stardust/blob/master/assets/tools/ranges/small.unity3d
