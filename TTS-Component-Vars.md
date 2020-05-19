@@ -1,4 +1,4 @@
-TTS grants limited direct access to some Unity components of game objects. The documentation for this feature is far from complete. Below are the components and associated vars that we have been able to extract so far. This is not a complete list, and will be updated as more are discovered.
+TTS grants limited direct access to some Unity components of game objects. The [documentation](https://api.tabletopsimulator.com/component/) for this feature is far from complete. Below are the components and associated vars that we have been able to extract so far. This is not a complete list, and will be updated as more are discovered.
 
 ### Vars for Transform
 Var Name | Type
